@@ -5,10 +5,10 @@ set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 include(FetchContent)
-# preloader-android 0.2.3. LeviLauncher ships the runtime library; only link here.
+# Commit pinned by LeviLauncher v1.7.8. Only link here.
 FetchContent_Declare(preloader
     GIT_REPOSITORY https://github.com/LiteLDev/preloader-android.git
-    GIT_TAG 92a5b2d49724ff76e66378b7b753373054fd7301)
+    GIT_TAG cc08b40a31471d3e2dedb267f5f17b28da2b0604)
 FetchContent_MakeAvailable(preloader)
 
 add_library(horion_port SHARED src/Main.cpp)
