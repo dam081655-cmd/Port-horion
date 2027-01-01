@@ -13,4 +13,4 @@ FetchContent_MakeAvailable(preloader)
 
 add_library(horion_port SHARED src/Main.cpp)
 target_compile_options(horion_port PRIVATE -Wall -Wextra -fvisibility=hidden)
-target_link_libraries(horion_port PRIVATE preloader)
+target_link_libraries(horion_port PRIVATE preloader log)
