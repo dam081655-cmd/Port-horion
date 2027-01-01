@@ -1,0 +1,8 @@
+{
+  "type": "preload-native",
+  "name": "Horion Port",
+  "author": "damz",
+  "version": "0.1.0",
+  "entry": "libhorion_port.so",
+  "minecraft_versions": []
+}
